@@ -14,3 +14,4 @@ Description:
 
 This project is a housing application that is user friendly and allows ease of access for first time property listers! Technicallly it is hosted on a local server that uses JSON Data to populate the search page.This is done so that the user can delete, edit (almost), create or remove any listings on the page. The client side routing provides a seemless user experience and along with automatic refreshing it makes for a quick, user-friendly application!
 
+Note: Application will automatically open on http://localhost:4000/
